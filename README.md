@@ -21,18 +21,18 @@ So far I've worked on rebuilding a 30-year-old ERP, a SaaS platform used by spor
 
 ## ✨ Highlights
 
-<table width="100%">
+<table>
   <tr>
-    <td align="center" width="25%"><h3>×5</h3><sub>faster load time on a critical<br>ERP component</sub></td>
-    <td align="center" width="25%"><h3>100+</h3><sub>automated tests on a booking API,<br>concurrency included</sub></td>
-    <td align="center" width="25%"><h3>~340</h3><sub>pull requests merged on a<br>production game server</sub></td>
-    <td align="center" width="25%"><h3>3+ yrs</h3><sub>of hands-on experience<br>in development teams</sub></td>
+    <td align="center" width="25%"><h3>×5</h3><sub>faster load time on a critical ERP component</sub></td>
+    <td align="center" width="25%"><h3>100+</h3><sub>automated tests on a booking API, concurrency included</sub></td>
+    <td align="center" width="25%"><h3>~340</h3><sub>pull requests merged on a production game server</sub></td>
+    <td align="center" width="25%"><h3>3+ yrs</h3><sub>of hands-on experience in development teams</sub></td>
   </tr>
 </table>
 
 ## 🛠️ Tech Stack
 
-<table width="100%">
+<table>
   <tr>
     <td width="22%"><b>Languages & Frameworks</b></td>
     <td><img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,ts,js,angular,react,nextjs,nestjs,express,nodejs,graphql,tailwind&perline=7" height="96" alt="Java, Spring, C#, .NET, TypeScript, JavaScript, Angular, React, Next.js, NestJS, Express, Node.js, GraphQL, Tailwind" /></td>
